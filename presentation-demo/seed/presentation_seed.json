@@ -1,0 +1,73 @@
+{
+  "settings": {
+    "focus_start": "09:30",
+    "focus_end": "11:30"
+  },
+  "tasks": [
+    "Finalize investor update",
+    "Review Atlas prototype metrics",
+    "Send roadmap recap to Priya"
+  ],
+  "events": [
+    {
+      "external_id": "presentation-demo-meeting-1",
+      "source": "google_calendar",
+      "type": "meeting",
+      "title": "Design sync with Priya",
+      "start_offset_minutes": 20,
+      "duration_minutes": 30,
+      "metadata": {
+        "attendees": [
+          "Priya Kapoor",
+          "Avery Chen"
+        ],
+        "location": "Google Meet"
+      }
+    },
+    {
+      "external_id": "presentation-demo-focus-1",
+      "source": "google_calendar",
+      "type": "focus",
+      "title": "Atlas prototype sprint",
+      "start_offset_minutes": 75,
+      "duration_minutes": 90,
+      "metadata": {
+        "project": "Atlas"
+      }
+    },
+    {
+      "external_id": "presentation-demo-note-1",
+      "source": "notes",
+      "type": "note",
+      "title": "Launch blockers to watch",
+      "start_offset_minutes": -90,
+      "duration_minutes": 0,
+      "metadata": {
+        "path": "presentation-demo/notes/Product Launch Pulse.md"
+      }
+    }
+  ],
+  "nudges": [
+    {
+      "generated_minutes_ago": 8,
+      "urgency_score": 0.92,
+      "reason": "meeting_soon_no_prep",
+      "suggestion_text": "You meet Priya in 20 minutes and still need a clean talking track. Draft a 3-bullet prep note now.",
+      "context": {
+        "meeting_title": "Design sync with Priya",
+        "person": "Priya",
+        "project": "Atlas"
+      }
+    },
+    {
+      "generated_minutes_ago": 18,
+      "urgency_score": 0.76,
+      "reason": "morning_planning",
+      "suggestion_text": "Your next deep-work block starts soon. Clear one quick admin task first so the focus window stays uninterrupted.",
+      "context": {
+        "project": "Atlas",
+        "task": "Finalize investor update"
+      }
+    }
+  ]
+}
